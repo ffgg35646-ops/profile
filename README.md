@@ -7,7 +7,7 @@
 ### 💻 Full-Stack Developer & Software Architect
 Focused on building robust backend architectures, scalable web applications, and automation tools.
 
----
+--
 
 ### 🛠️ Tech Stack & Tools
 
